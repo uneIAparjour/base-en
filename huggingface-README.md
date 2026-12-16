@@ -49,7 +49,7 @@ Every day, a new free or freemium generative AI tool is tested, described and ca
 
 ## Content
 
-- **1395 tools** (as of 16/12/2026)
+- **1396 tools** (as of 16/12/2026)
 - **33 categories**: chatbot, images, text, video, music, education, open source…
 - **Period** : February 16, 2023 → 16/12/2026
 - **Language**: English (translated)
