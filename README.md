@@ -39,9 +39,9 @@ Same 33 categories as the French base, translated: access, application, archives
 
 ## Key figures
 
-- **1399 tools** listed (as of 18/12/2026)
+- **1400 tools** listed (as of 19/12/2026)
 - **33 categories**
-- Range: 16/02/2023 → 18/12/2026
+- Range: 16/02/2023 → 19/12/2026
 
 ## Used by
 
