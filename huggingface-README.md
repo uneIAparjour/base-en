@@ -49,9 +49,9 @@ Every day, a new free or freemium generative AI tool is tested, described and ca
 
 ## Content
 
-- **1409 tools** (as of 28/12/2026)
+- **1410 tools** (as of 29/12/2026)
 - **33 categories**: chatbot, images, text, video, music, education, open source…
-- **Period** : February 16, 2023 → 28/12/2026
+- **Period** : February 16, 2023 → 29/12/2026
 - **Language**: English (translated)
 - **Coverage**: not 100% of the French base yet — only tools with a published English translation appear here
 
@@ -90,4 +90,4 @@ French dataset: [uneIAparjour/base](https://huggingface.co/datasets/uneIAparjour
 
 License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-> uneIAparjour.fr English dataset as of 28/12/2026, Bertrand Formet, CC BY 4.0 license.
+> uneIAparjour.fr English dataset as of 29/12/2026, Bertrand Formet, CC BY 4.0 license.
